@@ -25,7 +25,7 @@ def resize_batch(data, dataShape, type="bilinear"):
 
         for i in range(len(data)):
                 # result = resize(data[i], height=dataShape[0], width=dataShape[1], interpolation=interpolationType)
-                result = cv2.resize(data[i], (dataShape[1], dataShape[0]), interpolation=interpotationType)
+                result = cv2.resize(data[i], (dataShape[1], dataShape[0]), interpolation=interpolationType)
                 newData[i] = result.reshape(newData[i].shape)
         return newData
 
